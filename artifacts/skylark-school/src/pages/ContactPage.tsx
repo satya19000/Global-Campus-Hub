@@ -1,4 +1,5 @@
 import { useState, useEffect } from "react";
+import { setPageMeta } from "@/lib/seo";
 import { motion } from "framer-motion";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -11,7 +12,7 @@ export default function ContactPage() {
   const [submitted, setSubmitted] = useState(false);
 
   useEffect(() => {
-    document.title = "Contact Us — The Sky Lark School";
+    setPageMeta({ title: "Contact Us — The Sky Lark School", description: "Get in touch with The Sky Lark School. Visit our campus in Mumbai, call +91 22 1234 5678, or email info@skylarkschool.edu. Admissions enquiries welcome." });
   }, []);
 
   return (

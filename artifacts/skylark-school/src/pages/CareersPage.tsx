@@ -1,10 +1,11 @@
 import { useEffect } from "react";
+import { setPageMeta } from "@/lib/seo";
 import { motion } from "framer-motion";
 import { Button } from "@/components/ui/button";
 
 export default function CareersPage() {
   useEffect(() => {
-    document.title = "Careers — The Sky Lark School";
+    setPageMeta({ title: "Careers — The Sky Lark School", description: "Join The Sky Lark School team. Explore open positions for teachers, administrators, and support staff at our world-class international school." });
   }, []);
   const jobs = [
     { title: "Senior Mathematics Teacher", type: "Full Time", exp: "5+ Years", dept: "Academic" },

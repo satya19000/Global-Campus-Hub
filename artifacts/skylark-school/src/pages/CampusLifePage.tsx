@@ -1,4 +1,5 @@
 import { useState, useEffect } from "react";
+import { setPageMeta } from "@/lib/seo";
 import { motion, AnimatePresence } from "framer-motion";
 import { Button } from "@/components/ui/button";
 import { X, ZoomIn } from "lucide-react";
@@ -33,7 +34,7 @@ export default function CampusLifePage() {
   const [lightboxItem, setLightboxItem] = useState<typeof galleryItems[0] | null>(null);
 
   useEffect(() => {
-    document.title = "Campus Life — The Sky Lark School";
+    setPageMeta({ title: "Campus Life — The Sky Lark School", description: "Explore life at The Sky Lark School — Olympic sports complex, robotics labs, performing arts auditorium, library, cafeteria, and a vibrant 40-acre campus." });
   }, []);
 
   return (

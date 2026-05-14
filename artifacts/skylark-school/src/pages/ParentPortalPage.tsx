@@ -1,4 +1,5 @@
 import { useState, useEffect } from "react";
+import { setPageMeta } from "@/lib/seo";
 import { motion } from "framer-motion";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -145,9 +146,10 @@ export default function ParentPortalPage() {
   const [isAuthenticated, setIsAuthenticated] = useState(false);
 
   useEffect(() => {
-    document.title = isAuthenticated
-      ? "Parent Portal — The Sky Lark School"
-      : "Login — Parent Portal — The Sky Lark School";
+    setPageMeta({
+      title: isAuthenticated ? "Parent Portal — The Sky Lark School" : "Parent Portal Login — The Sky Lark School",
+      description: "The Sky Lark School Parent Portal — track attendance, homework, exam results, fee payments, circulars, and message teachers, all in one place.",
+    });
   }, [isAuthenticated]);
 
   if (!isAuthenticated) {

@@ -1,9 +1,10 @@
 import { useEffect } from "react";
+import { setPageMeta } from "@/lib/seo";
 import { motion } from "framer-motion";
 
 export default function AboutPage() {
   useEffect(() => {
-    document.title = "About Us — The Sky Lark School";
+    setPageMeta({ title: "About Us — The Sky Lark School", description: "Learn about The Sky Lark School's history, leadership, mission, vision, and international accreditations including IB, Cambridge and CBSE." });
   }, []);
 
   return (

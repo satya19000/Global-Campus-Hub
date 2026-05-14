@@ -1,4 +1,5 @@
 import { useState, useEffect } from "react";
+import { setPageMeta } from "@/lib/seo";
 import { motion, AnimatePresence } from "framer-motion";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -32,7 +33,7 @@ export default function AdmissionsPage() {
   };
 
   useEffect(() => {
-    document.title = "Admissions — The Sky Lark School";
+    setPageMeta({ title: "Admissions — The Sky Lark School", description: "Apply to The Sky Lark School. Complete our multi-step application, explore fee structures, key dates, and scholarship opportunities. Enrolments open for 2025-26." });
   }, []);
 
   return (

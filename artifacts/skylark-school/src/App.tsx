@@ -1,3 +1,4 @@
+import { lazy, Suspense } from "react";
 import { Switch, Route, Router as WouterRouter, useLocation } from "wouter";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { AnimatePresence, motion } from "framer-motion";
@@ -8,19 +9,20 @@ import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { ChatbotWidget } from "@/components/layout/ChatbotWidget";
 import { WhatsAppButton } from "@/components/layout/WhatsAppButton";
+import { PageSkeleton } from "@/components/ui/page-skeleton";
 import NotFound from "@/pages/not-found";
 
-import HomePage from "@/pages/HomePage";
-import AboutPage from "@/pages/AboutPage";
-import AcademicsPage from "@/pages/AcademicsPage";
-import AdmissionsPage from "@/pages/AdmissionsPage";
-import CampusLifePage from "@/pages/CampusLifePage";
-import SmartCampusPage from "@/pages/SmartCampusPage";
-import ParentPortalPage from "@/pages/ParentPortalPage";
-import GalleryPage from "@/pages/GalleryPage";
-import EventsPage from "@/pages/EventsPage";
-import CareersPage from "@/pages/CareersPage";
-import ContactPage from "@/pages/ContactPage";
+const HomePage = lazy(() => import("@/pages/HomePage"));
+const AboutPage = lazy(() => import("@/pages/AboutPage"));
+const AcademicsPage = lazy(() => import("@/pages/AcademicsPage"));
+const AdmissionsPage = lazy(() => import("@/pages/AdmissionsPage"));
+const CampusLifePage = lazy(() => import("@/pages/CampusLifePage"));
+const SmartCampusPage = lazy(() => import("@/pages/SmartCampusPage"));
+const ParentPortalPage = lazy(() => import("@/pages/ParentPortalPage"));
+const GalleryPage = lazy(() => import("@/pages/GalleryPage"));
+const EventsPage = lazy(() => import("@/pages/EventsPage"));
+const CareersPage = lazy(() => import("@/pages/CareersPage"));
+const ContactPage = lazy(() => import("@/pages/ContactPage"));
 
 const queryClient = new QueryClient();
 
@@ -43,20 +45,22 @@ function AnimatedRoutes() {
         exit="exit"
         className="flex-grow"
       >
-        <Switch location={location}>
-          <Route path="/" component={HomePage} />
-          <Route path="/about" component={AboutPage} />
-          <Route path="/academics" component={AcademicsPage} />
-          <Route path="/admissions" component={AdmissionsPage} />
-          <Route path="/campus-life" component={CampusLifePage} />
-          <Route path="/smart-campus" component={SmartCampusPage} />
-          <Route path="/parent-portal" component={ParentPortalPage} />
-          <Route path="/gallery" component={GalleryPage} />
-          <Route path="/events" component={EventsPage} />
-          <Route path="/careers" component={CareersPage} />
-          <Route path="/contact" component={ContactPage} />
-          <Route component={NotFound} />
-        </Switch>
+        <Suspense fallback={<PageSkeleton />}>
+          <Switch location={location}>
+            <Route path="/" component={HomePage} />
+            <Route path="/about" component={AboutPage} />
+            <Route path="/academics" component={AcademicsPage} />
+            <Route path="/admissions" component={AdmissionsPage} />
+            <Route path="/campus-life" component={CampusLifePage} />
+            <Route path="/smart-campus" component={SmartCampusPage} />
+            <Route path="/parent-portal" component={ParentPortalPage} />
+            <Route path="/gallery" component={GalleryPage} />
+            <Route path="/events" component={EventsPage} />
+            <Route path="/careers" component={CareersPage} />
+            <Route path="/contact" component={ContactPage} />
+            <Route component={NotFound} />
+          </Switch>
+        </Suspense>
       </motion.div>
     </AnimatePresence>
   );

@@ -1,4 +1,5 @@
 import { useState, useEffect } from "react";
+import { setPageMeta } from "@/lib/seo";
 import { motion } from "framer-motion";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -37,9 +38,10 @@ export default function SmartCampusPage() {
   const [alertSent, setAlertSent] = useState(false);
 
   useEffect(() => {
-    document.title = isAuthenticated
-      ? "Smart Campus Dashboard — The Sky Lark School"
-      : "Smart Campus Login — The Sky Lark School";
+    setPageMeta({
+      title: isAuthenticated ? "Smart Campus Dashboard — The Sky Lark School" : "Smart Campus Login — The Sky Lark School",
+      description: "The Sky Lark School Smart Campus — live CCTV feeds, real-time bus tracking, attendance board, notifications, and emergency alert system.",
+    });
   }, [isAuthenticated]);
 
   if (!isAuthenticated) {

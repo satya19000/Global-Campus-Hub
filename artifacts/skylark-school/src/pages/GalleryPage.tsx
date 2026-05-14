@@ -1,4 +1,5 @@
 import { useState, useEffect } from "react";
+import { setPageMeta } from "@/lib/seo";
 import { motion, AnimatePresence } from "framer-motion";
 import { X, ZoomIn, ChevronLeft, ChevronRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
@@ -48,7 +49,7 @@ export default function GalleryPage() {
   };
 
   useEffect(() => {
-    document.title = "Gallery — The Sky Lark School";
+    setPageMeta({ title: "Gallery — The Sky Lark School", description: "Browse The Sky Lark School photo gallery — academic events, sports championships, arts performances, robotics competitions, and vibrant campus life." });
     const handleKey = (e: KeyboardEvent) => {
       if (lightboxIndex === null) return;
       if (e.key === "ArrowLeft") prevItem();

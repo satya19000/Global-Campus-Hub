@@ -1,10 +1,11 @@
 import { useEffect } from "react";
+import { setPageMeta } from "@/lib/seo";
 import { motion } from "framer-motion";
 import { BookOpen, BrainCircuit, Code, Microscope, Monitor, GraduationCap } from "lucide-react";
 
 export default function AcademicsPage() {
   useEffect(() => {
-    document.title = "Academics — The Sky Lark School";
+    setPageMeta({ title: "Academics — The Sky Lark School", description: "Explore world-class academic programmes at The Sky Lark School — IB, Cambridge, CBSE, STEM, Robotics, AI, and IIT/NEET Foundation courses." });
   }, []);
   const programs = [
     { title: "Pre-Primary", icon: BookOpen, desc: "Foundational learning through play." },
