@@ -1,0 +1,212 @@
+Create a world-class futuristic international school website for a premium school named “The Sky Lark School”.
+
+The website should look more premium than top global school websites like American School of Bombay, Brighton College, GIIS, Kinkaid School, and SCAD.
+
+GOAL:
+Build a luxury international-standard school platform with modern UI/UX, smooth animations, AI-ready architecture, parent-friendly systems, and advanced smart-school features.
+
+TECH STACK:
+- Next.js latest version
+- Tailwind CSS
+- Framer Motion
+- TypeScript
+- Responsive Mobile-First Design
+- PWA support
+- Dark/Light mode
+- Firebase or Supabase backend
+- SEO optimized
+- Fast loading
+- Production-ready structure
+
+DESIGN STYLE:
+- Ultra-modern international school branding
+- Elegant typography
+- Cinematic hero sections
+- Apple-level clean UI
+- Glassmorphism + soft shadows
+- Smooth transitions
+- Premium animations
+- Blue + White + Gold luxury color palette
+- Modern cards and floating sections
+- Dynamic scrolling effects
+- Interactive UI
+- Full-width sections
+- Large premium visuals
+
+MAIN HOMEPAGE SECTIONS:
+
+1. HERO SECTION
+- Full-screen cinematic video background
+- School campus aerial visuals
+- Animated headline:
+  “Shaping Future Global Leaders”
+- CTA Buttons:
+  - Admissions Open
+  - Book Campus Tour
+  - Parent Login
+
+2. ABOUT SCHOOL
+- Mission and Vision
+- International standard education system
+- Animated statistics:
+  - Students
+  - Faculty
+  - Results
+  - Activities
+
+3. ACADEMICS
+- Pre-primary
+- Primary
+- Secondary
+- IIT/NEET foundation
+- Digital smart classrooms
+- STEM education
+- Robotics lab
+- AI learning programs
+
+4. CAMPUS EXPERIENCE
+- Interactive gallery
+- Virtual campus tour
+- 360-degree classroom previews
+- Sports facilities
+- Labs
+- Library
+- Auditorium
+
+5. LIVE SMART CAMPUS FEATURES
+This is the most important section.
+
+Create a secure “Smart Campus Dashboard” feature where:
+- School CCTV cameras can be integrated securely
+- Parent login based camera access
+- Role-based permissions
+- Encrypted streaming
+- Live bus tracking integration
+- Attendance tracking
+- Real-time student notifications
+- Emergency alert system
+- AI-powered security alerts
+
+Important:
+- CCTV feeds must NOT be publicly accessible
+- Secure login authentication mandatory
+- Camera streams visible only to authorized parents/admins
+- Dashboard UI should look futuristic and premium
+
+6. PARENT PORTAL
+- Student attendance
+- Homework
+- Exam results
+- Notifications
+- Fees payment
+- School circulars
+- AI chatbot assistant
+- Teacher communication
+
+7. ADMISSIONS SECTION
+- Online admission form
+- Animated application process
+- Fee structure
+- Download brochure
+- Scholarship information
+
+8. ACHIEVEMENTS SECTION
+- Toppers
+- Olympiad winners
+- Sports achievements
+- International competitions
+
+9. EVENTS SECTION
+- Upcoming events
+- Annual day
+- Sports day
+- Gallery and highlights
+
+10. TESTIMONIALS
+- Parents
+- Students
+- Alumni
+
+11. AI CHATBOT
+Create an AI-powered school assistant chatbot:
+- Admissions guidance
+- Fee details
+- Transport information
+- FAQ automation
+- Multilingual support
+- Voice support option
+
+12. CONTACT SECTION
+- Google Maps integration
+- WhatsApp floating button
+- Email
+- Phone
+- Social media links
+
+SPECIAL PREMIUM FEATURES:
+- Smooth page transitions
+- Scroll-triggered animations
+- Floating navigation bar
+- Dynamic counters
+- AI-enhanced UI interactions
+- Interactive hover effects
+- Elegant loading animations
+- Sticky smart navigation
+- Multi-language support
+- Accessibility optimized
+- Retina-quality visuals
+
+ADMIN PANEL:
+Create a complete admin dashboard with:
+- Student management
+- Teacher management
+- Attendance
+- CCTV control integration
+- Event updates
+- Notifications
+- Content management
+- Analytics dashboard
+
+SECURITY:
+- Enterprise-grade authentication
+- Secure parent login
+- JWT/Auth system
+- Database protection
+- CCTV encryption support
+- GDPR-style privacy structure
+
+PAGES TO CREATE:
+- Home
+- About
+- Academics
+- Admissions
+- Campus Life
+- Smart Campus
+- Parent Portal
+- Gallery
+- Events
+- Careers
+- Contact
+
+EXTRA REQUIREMENTS:
+- Fully responsive on mobile/tablet/desktop
+- SEO optimized metadata
+- Fast loading animations
+- Clean reusable components
+- Production-ready code
+- Organized folder structure
+- Modern scalable architecture
+
+OUTPUT:
+Generate:
+1. Complete frontend UI
+2. Backend architecture
+3. Admin dashboard
+4. Parent dashboard
+5. Smart CCTV integration structure
+6. Database schema
+7. Responsive layouts
+8. Premium animations
+9. Deployment-ready codebase
+
+The final output should look like a billion-dollar international smart school platform.
