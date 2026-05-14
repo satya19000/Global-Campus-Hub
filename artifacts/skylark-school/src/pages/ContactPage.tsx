@@ -122,17 +122,18 @@ export default function ContactPage() {
             <div className="rounded-2xl overflow-hidden border shadow-sm" style={{ height: "320px" }}>
               <iframe
                 title="The Sky Lark School — Campus Location"
-                src="https://www.openstreetmap.org/export/embed.html?bbox=72.820,19.070,72.900,19.130&amp;layer=mapnik&amp;marker=19.0990,72.8777"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3770.076085596944!2d72.87547751489997!3d19.09904698708906!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7c9b888ae67fd%3A0x81b6cc31e947b64e!2sBandra%20West%2C%20Mumbai%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1620000000000!5m2!1sen!2sin"
                 width="100%"
                 height="100%"
                 style={{ border: 0 }}
                 loading="lazy"
                 allowFullScreen
+                referrerPolicy="no-referrer-when-downgrade"
                 data-testid="map-embed"
               />
             </div>
             <p className="text-xs text-muted-foreground -mt-4 text-center">
-              Map data &copy; <a href="https://openstreetmap.org/copyright" className="underline hover:text-foreground" target="_blank" rel="noopener noreferrer">OpenStreetMap contributors</a>
+              Campus location on Google Maps &middot; Mumbai, India
             </p>
           </div>
         </div>
