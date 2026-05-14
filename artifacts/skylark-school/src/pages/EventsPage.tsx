@@ -1,7 +1,11 @@
+import { useEffect } from "react";
 import { motion } from "framer-motion";
 import { Calendar, MapPin, Clock } from "lucide-react";
 
 export default function EventsPage() {
+  useEffect(() => {
+    document.title = "Events — The Sky Lark School";
+  }, []);
   const events = [
     { title: "Annual Day Celebration", date: "October 15, 2023", time: "17:00 - 21:00", location: "Grand Auditorium", desc: "A spectacular evening of cultural performances by our students." },
     { title: "Inter-School Sports Meet", date: "November 02, 2023", time: "08:00 - 18:00", location: "Sports Complex", desc: "Athletes from across the city compete for glory." },

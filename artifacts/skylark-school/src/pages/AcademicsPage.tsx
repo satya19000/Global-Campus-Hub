@@ -1,7 +1,11 @@
+import { useEffect } from "react";
 import { motion } from "framer-motion";
 import { BookOpen, BrainCircuit, Code, Microscope, Monitor, GraduationCap } from "lucide-react";
 
 export default function AcademicsPage() {
+  useEffect(() => {
+    document.title = "Academics — The Sky Lark School";
+  }, []);
   const programs = [
     { title: "Pre-Primary", icon: BookOpen, desc: "Foundational learning through play." },
     { title: "Primary", icon: GraduationCap, desc: "Building core competencies." },

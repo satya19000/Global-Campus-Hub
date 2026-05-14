@@ -1,6 +1,11 @@
+import { useEffect } from "react";
 import { motion } from "framer-motion";
 
 export default function AboutPage() {
+  useEffect(() => {
+    document.title = "About Us — The Sky Lark School";
+  }, []);
+
   return (
     <div className="pt-24 pb-16">
       <div className="container mx-auto px-4 max-w-5xl">

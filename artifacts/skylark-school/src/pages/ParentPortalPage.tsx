@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import { motion } from "framer-motion";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -7,6 +7,12 @@ import { Calendar, Book, GraduationCap, CreditCard, MessageSquare, FileText } fr
 
 export default function ParentPortalPage() {
   const [isAuthenticated, setIsAuthenticated] = useState(false);
+
+  useEffect(() => {
+    document.title = isAuthenticated
+      ? "Parent Portal — The Sky Lark School"
+      : "Login — Parent Portal — The Sky Lark School";
+  }, [isAuthenticated]);
 
   if (!isAuthenticated) {
     return (

@@ -1,5 +1,6 @@
-import { Switch, Route, Router as WouterRouter } from "wouter";
+import { Switch, Route, Router as WouterRouter, useLocation } from "wouter";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
+import { AnimatePresence, motion } from "framer-motion";
 import { Toaster } from "@/components/ui/toaster";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { ThemeProvider } from "@/contexts/ThemeContext";
@@ -23,12 +24,26 @@ import ContactPage from "@/pages/ContactPage";
 
 const queryClient = new QueryClient();
 
-function Router() {
+const pageVariants = {
+  initial: { opacity: 0, y: 16 },
+  animate: { opacity: 1, y: 0, transition: { duration: 0.35, ease: "easeOut" as const } },
+  exit: { opacity: 0, y: -8, transition: { duration: 0.2, ease: "easeIn" as const } },
+};
+
+function AnimatedRoutes() {
+  const [location] = useLocation();
+
   return (
-    <div className="flex flex-col min-h-screen">
-      <Navbar />
-      <main className="flex-grow">
-        <Switch>
+    <AnimatePresence mode="wait" initial={false}>
+      <motion.div
+        key={location}
+        variants={pageVariants}
+        initial="initial"
+        animate="animate"
+        exit="exit"
+        className="flex-grow"
+      >
+        <Switch location={location}>
           <Route path="/" component={HomePage} />
           <Route path="/about" component={AboutPage} />
           <Route path="/academics" component={AcademicsPage} />
@@ -42,7 +57,16 @@ function Router() {
           <Route path="/contact" component={ContactPage} />
           <Route component={NotFound} />
         </Switch>
-      </main>
+      </motion.div>
+    </AnimatePresence>
+  );
+}
+
+function Layout() {
+  return (
+    <div className="flex flex-col min-h-screen">
+      <Navbar />
+      <AnimatedRoutes />
       <Footer />
       <ChatbotWidget />
       <WhatsAppButton />
@@ -56,7 +80,7 @@ function App() {
       <ThemeProvider defaultTheme="light">
         <TooltipProvider>
           <WouterRouter base={import.meta.env.BASE_URL.replace(/\/$/, "")}>
-            <Router />
+            <Layout />
           </WouterRouter>
           <Toaster />
         </TooltipProvider>

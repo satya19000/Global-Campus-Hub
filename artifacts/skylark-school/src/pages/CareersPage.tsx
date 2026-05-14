@@ -1,7 +1,11 @@
+import { useEffect } from "react";
 import { motion } from "framer-motion";
 import { Button } from "@/components/ui/button";
 
 export default function CareersPage() {
+  useEffect(() => {
+    document.title = "Careers — The Sky Lark School";
+  }, []);
   const jobs = [
     { title: "Senior Mathematics Teacher", type: "Full Time", exp: "5+ Years", dept: "Academic" },
     { title: "Robotics Instructor", type: "Full Time", exp: "3+ Years", dept: "STEM" },
