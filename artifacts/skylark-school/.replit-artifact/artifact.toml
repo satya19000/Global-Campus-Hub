@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "The Sky Lark School"
+version = "1.0.0"
+id = "artifacts/skylark-school"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 25420
+
+[services.development]
+run = "pnpm --filter @workspace/skylark-school run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/skylark-school", "run", "build" ]
+publicDir = "artifacts/skylark-school/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "25420"
+BASE_PATH = "/"
